@@ -130,7 +130,7 @@
         <p>Функция <code>btoa()</code> принимает только латинские символы (ASCII). Для кодирования произвольного текста &mdash; включая кириллицу, пробелы и эмодзи &mdash; строка сначала преобразуется в UTF-8 через связку <code>unescape(encodeURIComponent(...))</code>, а затем передаётся в <code>btoa()</code>. Это классический приём, работающий во всех браузерах, включая IE11. Обратное преобразование выполняется функцией <code>atob(decodeURIComponent(escape(...)))</code>: она сначала декодирует Base64 в «сырые» байты, а затем восстанавливает из них оригинальную строку.</p>
         <div class="example">
           Ассаляму алейкум &gt; 0JDRgdGB0LDQu9GP0LzRgyDQsNC70LXQudC60YPQvA==<br>
-          Привет, мир! &gt; 0J/RgNC40LLQtdGCLCBt0LjRgCE=<br>
+          Привет, мир! &gt; 0J/RgNC40LLQtdGCLCDQvNC40YAh<br>
           Hello, World! &gt; SGVsbG8sIFdvcmxkIQ==
         </div>
       </div>
