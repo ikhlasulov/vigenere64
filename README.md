@@ -36,6 +36,10 @@ The normalized 10-letter word is then encrypted with the Vigenère cipher using 
 
 The Base64 tab is independent of these rules: input text is converted to UTF-8 and encoded directly with the browser's built-in `btoa()`.
 
+## Credits
+
+- **Icons and favicon**: based on the [Tango icon theme](https://commons.wikimedia.org/wiki/Tango_icons) (Tango Desktop Project).
+
 ## License
 
 This project is licensed under the **GNU General Public License v3.0 or later**. See the [LICENSE](LICENSE) file for details.
