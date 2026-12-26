@@ -30,7 +30,7 @@ The Vigenère phrase is first normalized to exactly 10 characters through three 
 
 - **A — Shift** (if longer than 10): characters are removed one at a time depending on the position of a special character (non `a`–`z`), until the length is 10.
 - **B — Special-character substitution**: each special character is replaced by a letter corresponding to its position in the word (position 1 → `a`, position 2 → `b`, …).
-- **C — Padding** (if shorter than 10): letters are appended starting from the letter at index (length + 1) until the word reaches 10 characters.
+- **C — Padding** (if shorter than 10): letters are appended starting from the letter at position (length + 1) until the word reaches 10 characters.
 
 The normalized 10-letter word is then encrypted with the Vigenère cipher using the cyclic key `islam` and a ROT1 shift, so each ciphertext letter is `(plaintext letter + key letter + 1) mod 26`.
 
